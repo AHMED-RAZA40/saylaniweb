@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Help Us - Saylani Welfare Trust</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #f5faff;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #004aad;
+      color: white;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      width: 60px;
+      height: auto;
+      margin-right: 10px;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .center-text {
+      text-align: center;
+      flex: 1;
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .nav-right a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-right a:hover {
+      color: #ffd700;
+    }
+
+    .help-btn {
+      background-color: #f1c40f;
+      color: #004aad;
+      padding: 6px 12px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .help-btn:hover {
+      background-color: #ffd700;
+    }
+
+    /* Help Form Section */
+    .help-section {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .help-section h1 {
+      color: #004aad;
+      margin-bottom: 10px;
+    }
+
+    .help-section p {
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    form {
+      background-color: #e0f7df;
+      width: 400px;
+      margin: 0 auto;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      color: #004aad;
+      font-weight: 500;
+      margin-bottom: 5px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #004aad;
+      border-radius: 5px;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    input[type="submit"] {
+      background-color: #004aad;
+      color: white;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #00327a;
+    }
+
+    .thank-you {
+      display: none;
+      text-align: center;
+      padding: 40px;
+      font-size: 1.2rem;
+      color: #004aad;
+      background-color: #e0f7df;
+      width: 400px;
+      margin: 50px auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-left">
+      <img src="download.jpg" alt="saylani logo" class="logo">
+      <h2>Saylani Welfare</h2>
+    </div>
+
+    <p class="center-text">Saylani Welfare Trust has been serving humanity since 1999</p>
+
+    <div class="nav-right">
+      <a href="index.html">Home</a>
+      <a href="services.html">Our Services</a>
+      <a href="team.html">Our Team</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="help.html" class="help-btn">Help Us</a>
+    </div>
+  </nav>
+
+  <!-- Help Form -->
+  <section class="help-section">
+    <h1>Need Help?</h1>
+    <p>Please tell us your problem and how Saylani can help you.</p>
+
+    <form id="helpForm">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" placeholder="Enter your full name" required>
+
+      <label for="problem">What problem are you facing?</label>
+      <textarea id="problem" rows="3" placeholder="Describe your issue..." required></textarea>
+
+      <label for="help">How do you want Saylani to help?</label>
+      <textarea id="help" rows="3" placeholder="Tell us how we can support you..." required></textarea>
+
+      <input type="submit" value="Submit">
+    </form>
+
+    <div class="thank-you" id="thankYouMsg">
+      ✅ Thank you for contacting us!<br>
+      We will reach out to you as soon as possible.
+    </div>
+  </section>
+
+  <script>
+    const form = document.getElementById("helpForm");
+    const thankYou = document.getElementById("thankYouMsg");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault(); // stop page reload
+      form.style.display = "none"; // hide form
+      thankYou.style.display = "block"; // show thank-you message
+    });
+  </script>
+
+</body>
+</html>
+
